@@ -1,0 +1,42 @@
+.customerDetails{
+  display: flex;
+  border: 2px solid black;
+  padding: 20px;
+  background-color: aqua;
+}
+.itemInput{
+  border: 2px solid black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: aqua;
+  padding: 10px;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+.itemInput>div{
+  width: 300px;
+  margin: 10px;
+}
+.allProducts{
+  margin: 20px;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+}
+.allProducts>button{
+  margin-top: 10px;
+}
+.allProducts>table{
+  border: 2px solid black;
+  padding: 10px;
+}
+tr,td{
+  border: 1px solid aqua;
+}
+.generatedBillBox{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
